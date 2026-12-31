@@ -1,6 +1,6 @@
 cask "modus" do
-  version "1.0.23"
-  sha256 "0a31f7c5aa93fce9bbaa6b23544ed6ba1df9a5be7431c598fa3ac241c2232107"
+  version "1.0.24"
+  sha256 "0ffc5a7a1bad77345d4be3c2b5bf0d9f9c71a53249302bb67c25422c00bcecf3"
 
   url "https://github.com/leon4z/Modus/releases/download/v#{version}/Modus_#{version}_aarch64.dmg"
   name "Modus"
